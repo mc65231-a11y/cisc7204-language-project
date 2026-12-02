@@ -41,7 +41,7 @@ task T5.
 - **Limitations**: The endangerment source is a community mirror of the UNESCO Atlas (3rd ed.),
   not the published atlas, and is labelled as such on every figure. The study is descriptive;
   expert status classifications and cross-sectional records do not support predictive claims.
-- **Repository**: [cisc7204-language-project](https://github.com/<USERNAME>/cisc7204-language-project)
+- **Repository**: [cisc7204-language-project](https://github.com/mc65231-a1ly/cisc7204-language-project)
 - **Status**: Complete — final report, deck and reproducible archive submitted 2026-12-05.
 
 ## How I kept six people and five deadlines from colliding
@@ -55,5 +55,5 @@ to recover without touching the analysis deadline.
 ## Contact
 
 - UM student ID: MC652313
-- GitHub: [github.com/<USERNAME>](https://github.com/<USERNAME>)
+- GitHub: [github.com/mc65231-a1ly](https://github.com/mc65231-a1ly)
 - Course: CISC7204, University of Macau, 2026/2027 Semester 1

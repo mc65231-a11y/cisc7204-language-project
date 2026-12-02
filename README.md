@@ -54,10 +54,10 @@ This repository is SHEN CHUYUE's individual GitHub DS Portfolio copy of the Clas
 project, maintained as required by the CISC7204 semester-project brief.
 
 ```
-https://github.com/<USERNAME>/cisc7204-language-project
+https://github.com/mc65231-a1ly/cisc7204-language-project
 ```
 
-> Replace `<USERNAME>` with the repository owner before submitting. The grader uses this
+> This link points to the repository owner's individual portfolio copy. The grader uses this
 > link to inspect the work outside the archive. The team's shared repository is
 > https://github.com/CuiJunrui-um/cisc7204-language-project .
 
