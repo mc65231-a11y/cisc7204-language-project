@@ -54,7 +54,7 @@ This repository is SHEN CHUYUE's individual GitHub DS Portfolio copy of the Clas
 project, maintained as required by the CISC7204 semester-project brief.
 
 ```
-https://github.com/mc65231-a1ly/cisc7204-language-project
+https://github.com/mc65231-a11y/cisc7204-language-project
 ```
 
 > This link points to the repository owner's individual portfolio copy. The grader uses this
