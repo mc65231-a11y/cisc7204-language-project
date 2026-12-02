@@ -1,0 +1,14 @@
+stage,records,note
+D1 Glottolog - all rows,27177.0,"every level (family, language, dialect)"
+D1 - language level,8618.0,dialects and families excluded
+D1 - language level with coordinates,8304.0,records without both coordinates are excluded from every map
+D1 - with a macro-area,8296.0,8 records carry no macro-area and are not plotted
+D3 UNESCO mirror - rows,2722.0,community mirror of the 3rd edition
+D3 - distinct ISO 639-3 codes,2294.0,a language may list several codes
+D1 x D3 - matched to an endangered ISO code,2207.0,binary flag used in Figure 3
+D2 - rows dropped for a missing language id,1.0,an artefact row 81A-nan that would otherwise inflate the word-order sample by one
+D2 WALS parameter 81A - languages with a value,1375.0,SOV / SVO / VSO / VOS / OVS / OSV / no dominant
+D2 x D1 - matched on Glottocode or ISO 639-3,1323.0,96.2% of 1375; the remainder stay in the analysis but carry no word order
+D2 x D1 - unmatched,52.0,logged here and excluded from the word-order layer
+D2 coverage,16.6,"percent of the 8,304 mapped languages that carry a word-order value"
+OUT integrated table,8296.0,one row per documented language
